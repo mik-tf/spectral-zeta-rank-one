@@ -2,7 +2,9 @@
 
 Michaël Perreault
 
-Version 1.0, 2026-12-23. (DOI to be added)
+Version 1.0.1, 2026-12-23. (DOI: [10.5281/zenodo.25571373](https://doi.org/10.5281/zenodo.25571373))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25571373.svg)](https://doi.org/10.5281/zenodo.25571373)
 
 A computer-assisted proof about where the zeros of the spectral zeta function lie on four compact rank-one symmetric spaces.
 

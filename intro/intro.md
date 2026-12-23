@@ -25,7 +25,7 @@ header-includes:
 
 **Keywords.** Spectral zeta function, zeros, projective space, Riemann hypothesis, Hurwitz zeta function, interval arithmetic.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25571373](https://doi.org/10.5281/zenodo.25571373). CC BY 4.0.*
 
 # The objects, in words {#objects}
 

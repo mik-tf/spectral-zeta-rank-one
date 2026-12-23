@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Spectral zeta function, compact rank-one symmetric space, projective space, Hurwitz zeta function, zeros of Dirichlet series, interval arithmetic.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25571373](https://doi.org/10.5281/zenodo.25571373). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -550,7 +550,7 @@ Two checks use other software. The programs `p3_rp4_indep.py` and `p6_indep.py` 
 
 Each output directory has a manifest `SHA256SUMS`. The command lines, in order, are in the file `code/w3_1/REPRODUCE.md`. Figure \ref{fig.zeros} is drawn by `figures/zeros_p_f.py`.
 
-The code and data are archived at https://github.com/mik-tf/spectral-zeta-rank-one; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/spectral-zeta-rank-one (DOI: 10.5281/zenodo.25571373).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
