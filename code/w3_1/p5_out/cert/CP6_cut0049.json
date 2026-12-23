@@ -1,0 +1,21 @@
+{
+ "key": "CP6",
+ "tag": "cut0049",
+ "jobs": [
+  {
+   "job": "H,-49/2,0,-49/2,1/4",
+   "pieces": 2,
+   "min_margin": 0.5970713091073776,
+   "delta_mid": 0.0,
+   "delta_rad": 0.0,
+   "sec": 3.1
+  }
+ ],
+ "fails": [],
+ "sec": 3.1,
+ "code_sha256": {
+  "p4_cert.py": "95bf1a4132b5612e53b76f5d0b7eb28debd64f0026b35b75979944cedfcba91d",
+  "p4_core.py": "d3ba160e5e617b9a17b0ac62c172ecef4df6e7be0a3b301f99055f1308cfbe2a",
+  "rm.py": "dec4d977aba8079c3c394c1af0f9c69781a6d5fe572170c7560114fe8015c97b"
+ }
+}

@@ -1,0 +1,3 @@
+HP2 ray 31 pieces + cuts 31: total pieces 598, min margin 0.0075, cpu 2435 s, missing ['ray0165', 'ray0169', 'ray0173', 'ray0177', 'ray0181', 'ray0185'], gap None, absent cuts [], ray contiguous to Re -165/2, cuts contiguous to Re -165/2, OPEN
+CP6 ray 17 pieces + cuts 33: total pieces 350, min margin 0.0732, cpu 1040 s, missing ['ray0093', 'ray0097', 'ray0101', 'ray0105', 'ray0109', 'ray0113'], gap None, absent cuts [], ray contiguous to Re -93/2, cuts contiguous to Re -157/2, OPEN
+HP3 ray 29 pieces + cuts 0: total pieces 470, min margin 0.5499, cpu 1400 s, missing ['ray0157', 'ray0161', 'ray0165', 'ray0169', 'ray0173', 'ray0177'], gap None, absent cuts [], ray contiguous to Re -157/2, cuts contiguous to Re -41/2, OPEN

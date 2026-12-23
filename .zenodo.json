@@ -1,0 +1,31 @@
+{
+  "title": "Zeros of Spectral Zeta Functions on Four Rank-One Symmetric Spaces",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/spectral-zeta-rank-one",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>The spectral zeta function of a compact Riemannian manifold is Z(s), the sum of &lambda;<sup>-s/2</sup> over the nonzero Laplace eigenvalues, continued to the complex plane. Xu and Xu conjectured that on a compact rank-one symmetric space of dimension at least two every nonreal zero of Z has real part greater than 1/2. We prove this for four spaces: the real projective space RP<sup>4</sup>, the quaternionic projective spaces HP<sup>2</sup> and HP<sup>3</sup>, and the complex projective space CP<sup>6</sup>. On each of them, every zero with Re s &le; 1/2 is real and simple. The proof compares Z with one Hurwitz zeta function whose zeros are known. Explicit estimates treat the line Re s = 1/2 and the far left, and interval arithmetic treats a bounded region. We also prove, for all complex and quaternionic projective spaces of real dimension at least four and for the Cayley plane, that all but finitely many zeros with Re s &le; 3/4 are real; this part uses no computer and is new for HP<sup>m</sup> with m &ge; 2 and for the Cayley plane.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Spectral zeta function",
+    "compact rank-one symmetric space",
+    "projective space",
+    "Hurwitz zeta function",
+    "zeros of Dirichlet series",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

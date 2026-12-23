@@ -1,0 +1,21 @@
+{
+ "key": "OP2",
+ "tag": "t079",
+ "jobs": [
+  {
+   "job": "W,1/2,624,1/2,640",
+   "pieces": 16,
+   "min_margin": 0.9990426939504005,
+   "delta_mid": -0.023702066404439392,
+   "delta_rad": 0.0019276279763289494,
+   "sec": 22.2
+  }
+ ],
+ "fails": [],
+ "sec": 22.2,
+ "code_sha256": {
+  "p4_cert.py": "95bf1a4132b5612e53b76f5d0b7eb28debd64f0026b35b75979944cedfcba91d",
+  "p4_core.py": "d4cea629950f40b462055fc30d1fdfa843c54ade7310ebb324bde6c63b58b995",
+  "rm.py": "dec4d977aba8079c3c394c1af0f9c69781a6d5fe572170c7560114fe8015c97b"
+ }
+}
